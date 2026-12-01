@@ -243,3 +243,8 @@
 .trainer-list {
   margin-top: 48px;
 }
+
+/* 受講生の声：4件になったのでPCは2列×2段（12/01） */
+@media (min-width: 761px) {
+  .voice-grid { grid-template-columns: repeat(2, 1fr); }
+}
